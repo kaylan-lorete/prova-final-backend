@@ -1,0 +1,2 @@
+a) docker build -t app-fastapi-prova .
+b) docker run app-fastapi-prova -port 8000
